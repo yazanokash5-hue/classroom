@@ -153,11 +153,6 @@ export function formatBytes(n) {
   return `${(n / 1073741824).toFixed(2)} GB`;
 }
 
-export function useApi(path, deps = []) {
-  const [state, setState] = [null, null];
-  return { state, setState };
-}
-
 export function downloadText(name, text, mime = 'text/plain') {
   const blob = new Blob([text], { type: mime });
   const url = URL.createObjectURL(blob);
