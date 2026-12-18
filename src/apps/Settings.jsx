@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { api, formatBytes } from '../lib/api.js';
-import { AppIcon, Btn, Empty, Field, Modal, Segmented, Toggle } from '../lib/ui.jsx';
+import { api } from '../lib/api.js';
+import { AppIcon, Btn, Empty, Field, Modal, Segmented, Toggle, formatBytes } from '../lib/ui.jsx';
 import { useKv } from '../lib/useKv.js';
 import { APP_LIST, getApp, DEFAULT_PINNED, DEFAULT_DESKTOP } from './registry.jsx';
 import { ACCENTS, WALLPAPERS } from '../os/prefs.js';
